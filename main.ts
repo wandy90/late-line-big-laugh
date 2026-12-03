@@ -2,10 +2,10 @@
 // "Late Line, Big Laugh".
 //
 // The whole entry is one excuse for being late to work, delivered
-// deadpan, the way you'd actually say it to a boss: a bus driver who
-// stopped twice for the same old lady — once to help her cross the
-// road, and once more so she could cross straight back the way she
-// came. This program writes that line, once and unchanged,
+// deadpan, the way you'd actually say it to a boss: a driver who
+// stopped to walk an old lady across the road, then stopped a second
+// time so she could cross straight back the way she came. This
+// program writes that line, once and unchanged,
 // to entry.txt in the output directory, then reads it back and warns
 // on stderr if it ever strays outside the gate (1 to 140 characters,
 // a single line).
@@ -21,7 +21,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Sorry I'm late — my bus driver stopped to help an old lady cross the road, then stopped again so she could cross back. She'll vouch for me.";
+  "Sorry I'm late — my driver stopped to walk an old lady across the road, then stopped again so she could cross back. She'll vouch for me.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const target = join(outDir, "entry.txt");
